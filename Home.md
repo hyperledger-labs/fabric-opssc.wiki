@@ -1,4 +1,4 @@
-# Operations Smart Contract (OpsSC) for Hyperledger Fabric Wiki 
+# fabric-opssc wiki
 
 ## Materials
 
